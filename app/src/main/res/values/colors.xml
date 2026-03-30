@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta de cores Water Shake - tons de azul água -->
+    <color name="water_primary">#FF2196F3</color>
+    <color name="water_primary_dark">#FF1976D2</color>
+    <color name="water_primary_light">#FF64B5F6</color>
+    <color name="water_accent">#FF03A9F4</color>
+    <color name="water_bg">#FFF5FAFF</color>
+    <color name="water_card_bg">#FFE3F2FD</color>
+    <color name="water_track">#FFBBDEFB</color>
+    <color name="water_text_secondary">#FF78909C</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

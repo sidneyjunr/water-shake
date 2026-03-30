@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base do Water Shake com Material Design 3 -->
+    <style name="Base.Theme.AtvdParcial" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Cores primárias baseadas na paleta azul água -->
+        <item name="colorPrimary">@color/water_primary</item>
+        <item name="colorPrimaryContainer">@color/water_card_bg</item>
+        <item name="colorOnPrimaryContainer">@color/water_primary_dark</item>
+        <item name="colorSecondary">@color/water_accent</item>
+        <item name="colorSecondaryContainer">@color/water_track</item>
+    </style>
+
+    <style name="Theme.AtvdParcial" parent="Base.Theme.AtvdParcial" />
+</resources>

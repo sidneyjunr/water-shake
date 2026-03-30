@@ -1,0 +1,66 @@
+<resources>
+    <!-- Nome e subtítulo do app -->
+    <string name="app_name">Water Shake</string>
+    <string name="subtitle">Hidratação inteligente</string>
+
+    <!-- Card: Modo de registro -->
+    <string name="mode_title">Modo de registro</string>
+    <string name="mode_cup">Copo (200ml)</string>
+    <string name="mode_bottle">Garrafa</string>
+    <string name="bottle_size_hint">Tamanho da garrafa</string>
+    <string name="instruction_cup">Agite para registrar +200ml</string>
+    <string name="instruction_bottle">Agite para registrar +%dml</string>
+
+    <!-- Cards de estatísticas -->
+    <string name="glasses_label">Consumo</string>
+    <string name="last_update_label">Último registro</string>
+    <string name="no_record">Nenhum registro</string>
+    <string name="glasses_format">%d copos</string>
+    <string name="bottles_format">%d garrafas</string>
+
+    <!-- Modo contínuo (segundo plano) -->
+    <string name="background_title">Modo contínuo</string>
+    <string name="background_desc">Detecta agitações mesmo com o app fechado</string>
+    <string name="service_enabled">Modo contínuo ativado</string>
+    <string name="service_disabled">Modo contínuo desativado</string>
+
+    <!-- Diálogo de meta diária -->
+    <string name="goal_dialog_title">Meta diária</string>
+    <string name="goal_dialog_message">Quantos ml de água você quer beber por dia?</string>
+    <string name="goal_dialog_hint">Meta em ml</string>
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="goal_updated">Meta atualizada para %dml</string>
+
+    <!-- Diálogo de reset -->
+    <string name="reset_desc">Resetar progresso</string>
+    <string name="reset_title">Resetar progresso</string>
+    <string name="reset_message">Deseja zerar o consumo de água de hoje?</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="progress_reset">Progresso resetado!</string>
+
+    <!-- Feedback de shake -->
+    <string name="goal_reached">Meta diária atingida!</string>
+    <string name="water_added">+%dml registrado!</string>
+
+    <!-- Notificações -->
+    <string name="notification_cup">Quer registrar um copo de água? (+200ml)</string>
+    <string name="notification_bottle">Quer registrar uma garrafa de água? (+%dml)</string>
+
+    <!-- Formatos -->
+    <string name="goal_format">/ %d ml</string>
+    <string name="percentage_format">%d%%</string>
+    <string name="total_consumed">Você já bebeu %dml de água hoje</string>
+
+    <!-- Acessibilidade -->
+    <string name="water_icon_desc">Ícone de gota de água</string>
+    <string name="shake_icon_desc">Ícone de agitar celular</string>
+
+    <!-- Permissões -->
+    <string name="notification_permission_denied">Permissão de notificação negada. O modo contínuo precisa de notificações para funcionar.</string>
+
+    <!-- Instrução legada (mantida para compatibilidade) -->
+    <string name="instruction_title">Agite o celular</string>
+    <string name="instruction_desc">Simule o gesto de beber água para registrar +200ml</string>
+</resources>
